@@ -63,7 +63,7 @@ const HomePage = () => {
 
 function App() {
   return (
-    <div className="min-h-screen bg-background text-slate-200 font-sans">
+    <div className="min-h-screen bg-[#020617] text-slate-200 font-sans bg-[radial-gradient(circle_at_20%_10%,rgba(139,92,246,0.15),transparent_35%),radial-gradient(circle_at_80%_60%,rgba(34,211,238,0.1),transparent_35%)]">
       <BrowserRouter>
         <Header />
         {/* Ajout du gestionnaire de défilement par route */}

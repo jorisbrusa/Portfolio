@@ -65,7 +65,7 @@ const Work1: React.FC = () => {
   };
 
   return (
-    <section id="experience" className="py-36 px-6 bg-slate-900">
+    <section id="work" className="py-36 px-6 bg-slate-900">
       <div className="max-w-4xl mx-auto">
         <div className="mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Expérience</h2>

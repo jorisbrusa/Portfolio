@@ -9,13 +9,13 @@ const Intro1: React.FC = () => {
 
       <div className="max-w-4xl w-full text-center z-10 space-y-8">
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight text-white">
-          Développeur full stack <br/>
-          spécialisé <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400">en conception de sites web.</span>
+          Developpeur full stack <br/>
+          en evolution vers <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400">la Data & IA.</span>
         </h1>
         
         <p className="text-lg md:text-xl text-textSecondary max-w-2xl mx-auto leading-relaxed">
-          Etudiant en troisième année de BUT MMI, je me spécialise dans le développement web, 
-          avec une solide maîtrise de HTML, CSS et JavaScript.
+          Etudiant en troisieme annee de BUT MMI, je consolide mon profil web avec Python, SQL et
+          l'analyse de donnees pour construire des applications plus intelligentes et orientees decision.
         </p> 
       </div>
 
